@@ -1,0 +1,27 @@
+# Definición de la clase
+class Estudiante:
+ def   __init__(self, nombre, edad, carrera):
+     self.nombre = nombre
+     self.edad = edad
+     self.carrera = carrera
+
+ # Método 1
+ def estudiar(self):
+    print(f"{self.nombre} está estudiando.")
+
+
+ # Método 2 
+ def presentarse(self):
+    print(f"Hola, soy {self.nombre}, tengo {self.edad} años y estudio {self.carrera}.")
+
+
+# Crear objetos
+estudiante1 = Estudiante("Melany", 21, "Ingeniería")
+estudiante2 = Estudiante("Mercedes", 25, "Negocios y Administración")
+
+# Usar métodos
+estudiante1.presentarse()
+estudiante1.estudiar()
+
+estudiante2.presentarse()
+estudiante2.estudiar()
